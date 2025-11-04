@@ -1,0 +1,355 @@
+:root {
+  --brand: 244 115 33;
+  --brand-dark: 202 74 9;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: var(--font-manrope), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: radial-gradient(circle at top, rgba(244, 115, 33, 0.12), transparent 52%),
+    #020617;
+  color: rgb(248 250 252);
+  min-height: 100%;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font: inherit;
+}
+
+.container {
+  width: min(1200px, 92vw);
+  margin: 0 auto;
+}
+
+.glass {
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.92), rgba(15, 23, 42, 0.78));
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  box-shadow: 0 24px 60px -32px rgba(15, 23, 42, 0.75);
+  border-radius: 24px;
+}
+
+.badge {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding: 0.55rem 1.05rem;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: rgba(15, 23, 42, 0.75);
+}
+
+.grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.grid.cards {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.95rem 1.45rem;
+  background: linear-gradient(
+    135deg,
+    rgb(var(--brand) / 0.95),
+    rgb(var(--brand-dark) / 0.95)
+  );
+  color: white;
+  font-weight: 600;
+  border-radius: 999px;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+  box-shadow: 0 10px 32px -16px rgba(191, 72, 13, 0.8);
+}
+
+.cta-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 18px 38px -18px rgba(191, 72, 13, 0.92);
+}
+
+.cta-button.secondary {
+  background: rgba(15, 23, 42, 0.1);
+  color: rgb(248 250 252);
+  border: 1px solid rgba(148, 163, 184, 0.38);
+  box-shadow: none;
+}
+
+.section-title {
+  font-size: clamp(1.8rem, 2vw + 1rem, 2.5rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  font-size: clamp(1rem, 1vw + 0.4rem, 1.2rem);
+  color: rgb(148 163 184);
+  max-width: 620px;
+}
+
+.footer {
+  margin-top: 4rem;
+  padding: 2rem 0 3rem;
+  font-size: 0.9rem;
+  color: rgba(148, 163, 184, 0.66);
+  text-align: center;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(96, 165, 250, 0.16);
+  color: rgb(186 230 253);
+  font-size: 0.75rem;
+}
+
+.tag.legendary {
+  background: rgba(251, 191, 36, 0.18);
+  color: rgb(253 224 71);
+}
+
+.tag.shadow {
+  background: rgba(148, 163, 184, 0.22);
+  color: rgb(226 232 240);
+}
+
+.pricing-card {
+  padding: 2rem;
+  border-radius: 18px;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  background: rgba(15, 23, 42, 0.35);
+  display: grid;
+  gap: 1.4rem;
+}
+
+.pricing-card strong {
+  font-size: 2rem;
+}
+
+.market-stats {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+
+.stat-card {
+  padding: 1rem 1.3rem;
+  border-radius: 16px;
+  background: rgba(2, 6, 23, 0.42);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.stat-card strong {
+  font-size: 1.75rem;
+  display: block;
+}
+
+.news-card {
+  padding: 1.35rem 1.5rem;
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  background: rgba(15, 23, 42, 0.28);
+  display: grid;
+  gap: 0.65rem;
+}
+
+.hero {
+  padding: clamp(3rem, 12vh, 6.5rem) 0 clamp(4rem, 14vh, 7.5rem);
+  text-align: center;
+  display: grid;
+  gap: 2rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 2.5vw + 1.8rem, 3.75rem);
+  line-height: 1.1;
+  margin: 0;
+}
+
+.hero p {
+  margin: 0 auto;
+  max-width: 640px;
+  color: rgba(203, 213, 225, 0.84);
+  font-size: clamp(1rem, 0.8vw + 0.8rem, 1.2rem);
+}
+
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.cards-showcase {
+  margin-top: -5rem;
+  position: relative;
+  padding-bottom: 2rem;
+}
+
+.cards-showcase::before {
+  content: "";
+  position: absolute;
+  inset: 20% 15% auto;
+  height: 360px;
+  background: radial-gradient(circle, rgba(244, 115, 33, 0.2), transparent 60%);
+  filter: blur(40px);
+  z-index: -1;
+}
+
+.card-frame {
+  border-radius: 24px;
+  padding: 1.25rem;
+  background: linear-gradient(160deg, rgba(30, 41, 59, 0.9), rgba(8, 26, 40, 0.9));
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  display: grid;
+  gap: 1rem;
+}
+
+.card-frame .meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  color: rgba(148, 163, 184, 0.75);
+}
+
+.card-frame .price {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.card-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.card-gallery img {
+  border-radius: 20px;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.showcase-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: rgba(148, 163, 184, 0.75);
+  font-size: 0.9rem;
+  padding-top: 1rem;
+}
+
+.trusted-logos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-top: 2.25rem;
+}
+
+.trusted-logos span {
+  padding: 0.75rem 1.05rem;
+  border-radius: 999px;
+  border: 1px dashed rgba(148, 163, 184, 0.4);
+  color: rgba(148, 163, 184, 0.75);
+  font-size: 0.85rem;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.75rem;
+  align-items: start;
+}
+
+.contact-card {
+  padding: 2rem;
+  border-radius: 20px;
+  background: rgba(15, 23, 42, 0.45);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  display: grid;
+  gap: 1.2rem;
+}
+
+.contact-card form {
+  display: grid;
+  gap: 1rem;
+}
+
+.contact-card input,
+.contact-card textarea {
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: rgba(2, 6, 23, 0.65);
+  color: inherit;
+  resize: vertical;
+}
+
+.contact-card input:focus,
+.contact-card textarea:focus {
+  outline: 2px solid rgba(244, 115, 33, 0.45);
+  outline-offset: 2px;
+}
+
+.newsletter {
+  padding: 2rem;
+  border-radius: 20px;
+  background: rgba(244, 115, 33, 0.12);
+  border: 1px solid rgba(244, 115, 33, 0.28);
+  display: grid;
+  gap: 1.2rem;
+  color: rgba(249, 250, 251, 0.92);
+}
+
+.newsletter input {
+  border: 1px solid rgba(249, 250, 251, 0.45);
+  background: rgba(2, 6, 23, 0.55);
+  color: inherit;
+}
+
+.newsletter input::placeholder {
+  color: rgba(226, 232, 240, 0.72);
+}
+
+@media (max-width: 800px) {
+  .hero-cta {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-cta .cta-button {
+    width: 100%;
+    justify-content: center;
+  }
+}
